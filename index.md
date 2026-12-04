@@ -1,6 +1,5 @@
 ---
 layout: single
-title: "Welcome to GLACIS"
 permalink: /
 author_profile: false
 ---
