@@ -1,0 +1,19 @@
+
+main:
+  - title: "Home"
+    url: /
+
+  - title: "Team"
+    url: /team/
+
+  - title: "Highlights"
+    url: /highlights/
+
+  - title: "Publications"
+    url: /publications/
+
+  - title: "Software"
+    url: /software/
+
+  - title: "Contact"
+    url: /contact/
