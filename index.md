@@ -1,12 +1,9 @@
 ---
 layout: single
+title: ""
 permalink: /
 author_profile: false
 ---
-
-# GLACIS Research Project
-
-Welcome to the official website of the GLACIS ANR research project.
 
 ## About GLACIS
 
