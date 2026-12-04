@@ -4,10 +4,8 @@ minimal_mistakes_skin: "default"
 
 # Website information
 locale: "en-US"
-title: "GLACIS"
-subtitle: "ANR Research Project"
-description: "Official website of the GLACIS research project"
-
+title: "GLACIS - ANR Project, 2022 - 2026"
+description: "GLACIS - ANR"
 url: "https://glacis-anr.github.io"
 baseurl: ""
 
