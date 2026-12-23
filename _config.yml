@@ -4,13 +4,21 @@ minimal_mistakes_skin: "default"
 
 # Website information
 locale: "en-US"
-title: "GLACIS - ANR 2022 - 2026"
+title: "GLACIS - ANR (2022-26)"
 description: "GLACIS - ANR"
 url: "https://glacis-anr.github.io"
 baseurl: ""
 
 # Navigation and appearance
+masthead_logo: "/assets/img/anr-logo.png"
 search: false
+
+# Hide the RSS icon and Feed link in the footer.
+atom_feed:
+  hide: true
+
+include:
+  - _bibliography
 
 # Plugins
 plugins:

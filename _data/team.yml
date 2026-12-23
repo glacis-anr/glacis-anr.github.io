@@ -1,0 +1,54 @@
+- affiliation: Inria Saclay & Université Paris-Saclay - ex)situ
+  members:
+    - name: Theophanis Tsandilas
+      photo: tsandilas.jpg
+      url: https://perso.lisn.upsaclay.fr/fanis/
+      role: Coordinator, Inria researcher
+    - name: Michel Beaudouin-Lafon
+      photo: beaudouin-lafon.jpg
+      url: https://perso.lisn.upsaclay.fr/mbl/
+      role: Professor, Université Paris-Saclay
+    - name: Vincent Bonczak
+      photo: bonczak.jpg
+      url: https://perso.lisn.upsaclay.fr/bonczak/
+      role: PhD student (2023 - 2026)
+    - name: Anna Offenwanger
+      photo: offenwanger.jpg
+      url: https://oceannexus.org/people/anna-offenwanger/
+      role: PhD student (2021 - 2025)
+    - name: Sotiris Piliouras
+      photo: piliouras.jpg
+      url: https://sotiris-piliouras.webflow.io/
+      role: Research intern & PhD student
+- affiliation: Inria Université Côte d’Azur - GraphDeco
+  members:
+    - name: Adrien Bousseau
+      photo: bousseau.jpg
+      url: https://www-sop.inria.fr/members/Adrien.Bousseau/
+      role: Research Director
+    - name: Anran Qi
+      photo: qi.jpg
+      url: https://anranqi.github.io/
+      role: Post-doctoral fellow
+- affiliation: École Centrale de Lyon
+  members:
+    - name: Romain Vuillemot
+      photo: vuillemot.jpg
+      url: https://romain.vuillemot.net/
+      role: Associate Professor
+    - name: Theo Jaunet
+      photo: jaunet.jpg
+      url: https://theo-jaunet.github.io/
+      role: Research engineer
+- affiliation: Inria Bordeaux - Bivwac
+  members:
+    - name: Pierre Dragicevic
+      photo: dragicevic.jpg
+      url: https://dragice.fr/
+      role: Inria researcher
+- affiliation: University of Toronto - Department of Computer Science
+  members:
+    - name: Fanny Chevalier
+      photo: chevalier.jpg
+      url: https://fannychevalier.net/
+      role: Associate Professor

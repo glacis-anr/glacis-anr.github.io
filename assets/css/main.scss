@@ -1,4 +1,3 @@
-
 ---
 ---
 
@@ -7,10 +6,225 @@
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
 @import "minimal-mistakes";
 
+// Page content link colors
+$site-link: #1764ad;
+$site-link-active: darken($site-link, 12%);
+
+.page__content a[href]:not(.btn):not(.header-link) {
+  color: $site-link;
+  text-decoration: none;
+
+  &:hover,
+  &:focus {
+    color: $site-link-active;
+    text-decoration: none;
+  }
+}
+
 /* Sticky navigation bar */
 .masthead {
   position: sticky;
   top: 0;
   z-index: 1000;
   background: $background-color;
+}
+
+// Footer spacing
+.page__footer {
+  margin-top: 1.5em;
+
+  footer {
+    margin-top: 0;
+    padding-block: 1em;
+  }
+}
+
+#publication-list {
+  h2 {
+    margin: 1.5rem 0 0.35rem;
+    font-size: 1.0rem;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0.65rem 0;
+  }
+
+  .publication-teaser {
+    flex: none;
+    width: clamp(3rem, 18vw, 6rem);
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    object-position: center top;
+  }
+
+  li + li {
+    border-top: 1px solid $border-color;
+  }
+
+  li p {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+
+  li strong {
+    font-size: 0.9rem;
+  }
+}
+
+// Use the same base size at every viewport width, respecting browser preferences.
+html {
+  font-size: 112.5%;
+}
+
+.greedy-nav {
+  .site-logo {
+    flex: none;
+    margin-inline-end: 0.75rem;
+
+    img {
+      display: block;
+      width: auto;
+      height: auto;
+      max-height: 2rem;
+    }
+  }
+
+  .site-title {
+    color: #3c3a3a;
+    margin-inline-end: 1rem;
+  }
+
+  .masthead__menu-item {
+    font-size: 1.0rem;
+  }
+
+  a[aria-current="page"] {
+    color: #42484d;
+    font-weight: bold;
+  }
+
+  .visible-links a::before {
+    content: none;
+  }
+
+  .hidden-links a[aria-current="page"] {
+    background: #eef0f1;
+  }
+}
+
+.team-page .page {
+  float: none;
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline-end: 0;
+}
+
+.team-page .page__content > p:first-of-type {
+  padding-inline-start: 1rem;
+}
+
+.page__content .team {
+
+  h2 {
+    margin: 1.6em 0 1em;
+    font-size: 1.125em;
+    text-wrap: balance;
+  }
+
+  ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(Min(100%, 12.5em), 1fr));
+    gap: 1.5em 0.75em;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    min-width: 0;
+    margin: 0;
+    text-align: center;
+    font-size: 0.89em;
+    line-height: 1.35;
+    text-wrap: balance;
+  }
+
+  a {
+    display: block;
+    font-weight: bold;
+  }
+
+  img {
+    display: block;
+    width: 7em;
+    aspect-ratio: 1;
+    margin: 0 auto 0.6em;
+    border-radius: 50%;
+  }
+
+  span {
+    display: block;
+    margin-top: 0.3em;
+    font-size: 0.875em;
+  }
+}
+
+.page__content .software-tools {
+  padding: 0;
+  list-style: none;
+
+  li {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 7rem;
+    padding: 0.9rem 0 0.9rem 10rem;
+    margin: 0;
+  }
+
+  li + li {
+    border-top: 1px solid $border-color;
+  }
+
+  a {
+    align-self: flex-start;
+  }
+
+  img {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 9rem;
+    height: 6rem;
+    object-fit: contain;
+  }
+
+  @media (max-width: 32em) {
+    li {
+      padding-left: 0;
+    }
+
+    img {
+      position: static;
+      display: block;
+      transform: none;
+      width: 12rem;
+      height: 8rem;
+      margin-bottom: 0.5rem;
+      object-position: left center;
+    }
+  }
 }

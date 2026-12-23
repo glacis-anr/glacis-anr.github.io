@@ -1,19 +1,16 @@
 
 main:
-  - title: "Home"
+  - title: "home"
     url: /
 
-  - title: "Team"
+  - title: "partners"
     url: /team/
 
-  - title: "Highlights"
-    url: /highlights/
-
-  - title: "Publications"
+  - title: "publications"
     url: /publications/
 
-  - title: "Software"
+  - title: "software"
     url: /software/
 
-  - title: "Contact"
+  - title: "contact"
     url: /contact/
