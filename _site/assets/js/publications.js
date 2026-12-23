@@ -23,7 +23,7 @@
   function makePublication(fields) {
     const item = document.createElement("li");
     const teaser = displayText(fields.teaser);
-    if (teaser && !/[\\/\\\\]/.test(teaser) && teaser !== "." && teaser !== "..") {
+    if (publications.dataset.teaserDirectory && teaser && !/[\\/\\\\]/.test(teaser) && teaser !== "." && teaser !== "..") {
       const preview = document.createElement("img");
       preview.className = "publication-teaser";
       preview.alt = "";

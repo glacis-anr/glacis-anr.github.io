@@ -6,7 +6,9 @@
 {% include copyright.html %}
 <html lang="{{ locale | replace: '_', '-' | default: 'en' }}" class="no-js" dir="{{ page.direction | default: layout.direction | default: site.direction | default: 'ltr' }}">
   <head>
-    {% include head.html locale=locale %}
+    {% capture theme_head %}{% include head.html locale=locale %}{% endcapture -%}
+    {% capture versioned_css %}assets/css/main.css?v={{ site.time | date: '%s' }}{% endcapture -%}
+    {{ theme_head | replace: 'assets/css/main.css', versioned_css }}
     {% include head/custom.html %}
   </head>
 

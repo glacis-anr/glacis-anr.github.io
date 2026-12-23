@@ -11,14 +11,14 @@ permalink: /software/
       <img src="{{ 'https://physically-inspired-vis.github.io/study%20gallery/P15.1.png' | relative_url }}" alt="A circular glyph with blue and yellow bars in the editor">
       <strong>VisArmature+VisClay</strong>
     </a>
-    <span>Author physically-inspired visualizations.</span>
+    <span>Author 3D visualizations that draw on cues from the physical world — such as materials, lighting, depth, deformation, or physically suggestive motion — to communicate data. </span>
   </li>
   <li>
     <a href="https://vbonczak.gitlab.io/gl/">
       <img src="{{ '/assets/img/glyphaestus.png' | relative_url }}" alt="A circular glyph with blue and yellow bars in the editor">
       <strong>Glyphaestus</strong>
     </a>
-    <span>Combine graphical elements into reusable glyphs whose shapes and appearance vary with data.</span>
+    <span>Combine graphical elements into composite hierarchical glyphs whose shapes and appearance vary with data.</span>
   </li>
     <li>
     <a href="https://github.com/centralelyon/descript-sketches">

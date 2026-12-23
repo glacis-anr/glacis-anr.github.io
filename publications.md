@@ -15,4 +15,4 @@ permalink: /publications/
 -->
 
 <script defer src="{{ '/assets/js/vendor/bibtex/bibtexParse.js' | relative_url }}"></script>
-<script defer src="{{ '/assets/js/publications.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/publications.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
