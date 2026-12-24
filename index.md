@@ -9,7 +9,7 @@ author_profile: false
 
 GLACIS is a research project supported by the French National Research Agency (ANR) under grant [ANR-21-CE33-0002](https://anr.fr/Projet-ANR-21-CE33-0002). The project ran from 2022 to 2026.
 
-The project explores visualization design practices. It investigates tools and techniques that can help graphic designers, illustrators, data journalists, and infographic artists create expressive visualizations for communication. Beyond design and visualization professionals, it also examines how people without formal design training can create personal visual representations of their data, drawing inspiration from initiatives that seek to democratize visualization practices, such the [Dear Data project](https://www.dear-data.com/theproject).  
+The project explores visualization design practices. It investigates tools and techniques that can help graphic designers, illustrators, data journalists, and infographic artists create expressive visualizations for communication. Beyond design and visualization professionals, it also examines how people without formal design training can create personal visual representations of their data, drawing inspiration from initiatives that seek to democratize visualization practices, such as the [Dear Data project](https://www.dear-data.com/theproject).  
 
 <figure>
   <img src="{{ '/assets/img/data-garden.jpg' | relative_url }}" alt="Hand-drawn flowering plants on the left and DataGarden’s visual mapping controls on the right.">

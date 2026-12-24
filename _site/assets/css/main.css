@@ -1338,7 +1338,7 @@ body { display: -webkit-box; display: -ms-flexbox; display: flex; min-height: 10
 html { font-size: 112.5%; }
 
 .greedy-nav .site-logo { flex: none; margin-inline-end: 0.75rem; }
-.greedy-nav .site-logo img { display: block; width: auto; height: auto; max-height: 2rem; }
+.greedy-nav .site-logo img { display: block; width: auto; height: auto; max-height: 2.3rem; }
 .greedy-nav .site-title { color: #3c3a3a; margin-inline-end: 1rem; }
 .greedy-nav .masthead__menu-item { font-size: 1.0rem; }
 .greedy-nav a[aria-current="page"] { color: #42484d; font-weight: bold; }
