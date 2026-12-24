@@ -42,6 +42,13 @@ permalink: /software/
     <span>Recover data from hand-drawn infographics.</span>
   </li>
   <li>
+    <a href="https://github.com/momentsvr/demo">
+      <img src="{{ '/assets/img/momentsvr_cscw25.png' | relative_url }}" alt="A winding panorama assembled from outdoor video frames">
+      <strong>MomentsVR</strong>
+    </a>
+    <span>Curate memories of remote places and migration experiences in an immersive space.</span>
+  </li>
+  <li>
     <a href="https://github.com/datagarden-git/datagarden">
       <img src="{{ '/assets/img/datagarden.png' | relative_url }}" alt="A botanical sketch alongside a visualization template">
       <strong>DataGarden</strong>
