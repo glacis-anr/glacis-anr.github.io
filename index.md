@@ -1,5 +1,6 @@
 ---
 layout: single
+classes: home-page
 title: ""
 permalink: /
 author_profile: false

@@ -1339,13 +1339,15 @@ html { font-size: 112.5%; }
 
 .greedy-nav .site-logo { flex: none; margin-inline-end: 0.75rem; }
 .greedy-nav .site-logo img { display: block; width: auto; height: auto; max-height: 2.3rem; }
-.greedy-nav .site-title { color: #3c3a3a; margin-inline-end: 1rem; }
+.greedy-nav .site-title:empty { display: none; }
 .greedy-nav .masthead__menu-item { font-size: 1.0rem; }
 .greedy-nav a[aria-current="page"] { color: #42484d; font-weight: bold; }
 .greedy-nav .visible-links a::before { content: none; }
 .greedy-nav .hidden-links a[aria-current="page"] { background: #eef0f1; }
 
-.team-page .page { float: none; width: 100%; max-width: 1200px; margin-inline: auto; padding-inline-end: 0; }
+.home-page .page, .team-page .page { float: none; width: 100%; max-width: 1200px; margin-inline: auto; padding-inline-end: 0; }
+
+.home-page .page { max-width: 840px; }
 
 .team-page .page__content > p:first-of-type { padding-inline-start: 1rem; }
 

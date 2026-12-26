@@ -100,9 +100,8 @@ html {
     }
   }
 
-  .site-title {
-    color: #3c3a3a;
-    margin-inline-end: 1rem;
+  .site-title:empty {
+    display: none;
   }
 
   .masthead__menu-item {
@@ -123,12 +122,17 @@ html {
   }
 }
 
+.home-page .page,
 .team-page .page {
   float: none;
   width: 100%;
   max-width: 1200px;
   margin-inline: auto;
   padding-inline-end: 0;
+}
+
+.home-page .page {
+  max-width: 840px;
 }
 
 .team-page .page__content > p:first-of-type {

@@ -4,12 +4,8 @@
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
-        <!---
-        <span class="site-title">
-          {{ site.masthead_title | default: site.title | escape_once | strip }}
-          {% if site.subtitle %}<span class="site-subtitle">{{ site.subtitle | escape_once | strip }}</span>{% endif %}
-        </span>
-      -->
+        <!-- GreedyNav measures this element even when there is no title. -->
+        <span class="site-title" aria-hidden="true"></span>
         {% if site.masthead_logo %}
           <span class="site-logo">
             <img src="{{ site.masthead_logo | relative_url }}" width="260" height="67" alt="ANR – Agence nationale de la recherche">
